@@ -1,0 +1,19 @@
+{
+  "slug": "char-dham-adi-shankara-circuit",
+  "pillar": "epics",
+  "image_query": "Badrinath Temple Uttarakhand",
+  "confidence": "high",
+  "tweets": [
+    "Badrinath, Dwarka, Puri, Rameswaram — the Char Dham. Tradition holds that Adi Shankara, the 8th-century philosopher-saint, wove these four distant shrines into one circuit, anchoring Advaita Vedanta to every corner of the subcontinent."
+  ],
+  "format": "showcase",
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Badrinath_temple_entrance.JPG/3840px-Badrinath_temple_entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ketan0212 / Wikimedia Commons (CC BY-SA 3.0)",
+    "alt": "char-dham-adi-shankara-circuit — File:Badrinath temple entrance.JPG"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-01",
+  "slot": "evening"
+}
