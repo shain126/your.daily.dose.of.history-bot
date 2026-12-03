@@ -9,8 +9,12 @@
   ],
   "format": "showcase",
   "image": null,
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-03",
-  "slot": "morning"
+  "slot": "morning",
+  "tweet_ids": [
+    "2128290785971892309",
+    "2128290795673251883"
+  ]
 }
