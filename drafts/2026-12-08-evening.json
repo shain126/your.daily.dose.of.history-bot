@@ -1,0 +1,20 @@
+{
+  "slug": "madhubani-painting-horror-vacui",
+  "pillar": "art",
+  "image_query": "Madhubani painting Mithila folk art",
+  "confidence": "high",
+  "tweets": [
+    "Madhubani painting, born on the mud walls of Bihar's Mithila villages: women ground turmeric, kohl, and flower petals into pigment, painting with bamboo twigs, filling every inch of surface — leaving no space bare, a style called horror vacui.",
+    "A 1934 earthquake in Bihar cracked open courtyard walls, exposing these paintings to a British official — the first outside glimpse of a tradition women had kept for generations. Follow @yddoseOfHistory for your daily dose of history"
+  ],
+  "format": "showcase",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Madhubani_painting_by_Bhuvana_Meenakshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Bhuvana Meenakshi / Wikimedia Commons (CC BY-SA 3.0)",
+    "alt": "madhubani-painting-horror-vacui — File:Madhubani painting by Bhuvana Meenakshi.jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-08",
+  "slot": "evening"
+}
