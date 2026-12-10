@@ -1,0 +1,20 @@
+{
+  "slug": "shore-temple-mahabalipuram-pallava",
+  "pillar": "temples",
+  "image_query": "Shore Temple Mahabalipuram",
+  "confidence": "high",
+  "tweets": [
+    "The Shore Temple at Māmallapuram, raised by the Pallavas under Narasiṃhavarman II around 700 CE, is among South India's earliest structural stone temples — its granite shrines to Śiva and Viṣṇu have faced the Bay of Bengal for thirteen centuries.",
+    "European sailors once called this coast the \"Seven Pagodas,\" believing six sister temples lay drowned offshore. The 2004 tsunami briefly pulled back the sea and exposed carved stone remains nearby — old legend, real seabed. Follow @yddoseOfHistory for your daily dose of history"
+  ],
+  "format": "showcase",
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Shore_Temple%2C_Mahabalipuram_1.jpg/3840px-Shore_Temple%2C_Mahabalipuram_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rangan Datta Wiki / Wikimedia Commons (CC BY-SA 4.0)",
+    "alt": "shore-temple-mahabalipuram-pallava — File:Shore Temple, Mahabalipuram 1.jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-10",
+  "slot": "evening"
+}
