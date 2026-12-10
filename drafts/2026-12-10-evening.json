@@ -13,8 +13,12 @@
     "attribution": "Rangan Datta Wiki / Wikimedia Commons (CC BY-SA 4.0)",
     "alt": "shore-temple-mahabalipuram-pallava — File:Shore Temple, Mahabalipuram 1.jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-10",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2131072865432650116",
+    "2131072877050937626"
+  ]
 }
