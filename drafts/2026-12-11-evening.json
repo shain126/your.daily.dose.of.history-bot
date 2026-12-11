@@ -1,0 +1,19 @@
+{
+  "slug": "ashoka-pillar-edicts-lauriya-nandangarh",
+  "pillar": "empires",
+  "image_query": "Lauriya Nandangarh Ashoka pillar",
+  "confidence": "high",
+  "tweets": [
+    "Aśoka's pillar at Lauriya-Nandangarh, Bihar. Mauryan, c. 3rd century BCE. Polished to a mirror-like sheen from a single block of sandstone, it carries edicts in Brāhmī urging dhamma: restraint, compassion and respect for all faiths, written for the whole realm to read."
+  ],
+  "format": "showcase",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lauriya_Nandangarh_East_Face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Eugen Hultzsch (died 1927) / Wikimedia Commons (Public domain)",
+    "alt": "ashoka-pillar-edicts-lauriya-nandangarh — File:Lauriya Nandangarh East Face.jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-11",
+  "slot": "evening"
+}
