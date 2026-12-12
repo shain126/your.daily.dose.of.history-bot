@@ -1,0 +1,20 @@
+{
+  "slug": "khajuraho-temples",
+  "pillar": "temples",
+  "image_query": "Khajuraho temple",
+  "confidence": "fallback",
+  "format": "showcase",
+  "tweets": [
+    "Khajuraho Temples. The Chandelas built the Khajuraho temples in about 200 years; the jungle then hid them for centuries.",
+    "Follow @yddoseOfHistory for your daily dose of history 🇮🇳\n📷 Marcin Białek / Wikimedia Commons (CC BY-SA 4.0)"
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Khajuraho_Vishwanath_temple_2010.jpg/3840px-Khajuraho_Vishwanath_temple_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Marcin Białek / Wikimedia Commons (CC BY-SA 4.0)",
+    "alt": "khajuraho-temples — File:Khajuraho Vishwanath temple 2010.jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-12",
+  "slot": "evening"
+}
