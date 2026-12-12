@@ -13,8 +13,12 @@
     "attribution": "Marcin Białek / Wikimedia Commons (CC BY-SA 4.0)",
     "alt": "khajuraho-temples — File:Khajuraho Vishwanath temple 2010.jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-12",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2131798351360184342",
+    "2131798362689048668"
+  ]
 }
