@@ -13,8 +13,12 @@
     "attribution": "Slyronit / Wikimedia Commons (CC BY-SA 4.0)",
     "alt": "golden-temple-amritsar — File:Panorama of Golden Temple, Amritsar at night.jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-13",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2132149577461735750",
+    "2132149587687460962"
+  ]
 }
