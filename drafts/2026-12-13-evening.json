@@ -1,0 +1,20 @@
+{
+  "slug": "golden-temple-amritsar",
+  "pillar": "epics",
+  "image_query": "Golden Temple Amritsar",
+  "confidence": "fallback",
+  "format": "showcase",
+  "tweets": [
+    "The Golden Temple. Amritsar's Golden Temple runs the world's largest free community kitchen, serving all comers every single day.",
+    "Follow @yddoseOfHistory for your daily dose of history 🇮🇳\n📷 Slyronit / Wikimedia Commons (CC BY-SA 4.0)"
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Panorama_of_Golden_Temple%2C_Amritsar_at_night.jpg/3840px-Panorama_of_Golden_Temple%2C_Amritsar_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Slyronit / Wikimedia Commons (CC BY-SA 4.0)",
+    "alt": "golden-temple-amritsar — File:Panorama of Golden Temple, Amritsar at night.jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-13",
+  "slot": "evening"
+}
