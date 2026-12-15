@@ -1,0 +1,20 @@
+{
+  "slug": "tirumala-tirupati",
+  "pillar": "epics",
+  "image_query": "Tirumala Venkateswara Temple",
+  "confidence": "fallback",
+  "format": "showcase",
+  "tweets": [
+    "Tirumala Tirupati. Tirumala's Venkateswara Temple is among the most visited pilgrimage sites on Earth, drawing tens of thousands daily.",
+    "Follow @yddoseOfHistory for your daily dose of history 🇮🇳\n📷 Dinesh Kumar (DK) from Bangalore, Karnataka, India / Wikimedia Commons (CC BY-SA 2.0)"
+  ],
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tirumala_Venkateswara_Temple%2C_Tirupati_%2824255760451%29.jpg/3840px-Tirumala_Venkateswara_Temple%2C_Tirupati_%2824255760451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dinesh Kumar (DK) from Bangalore, Karnataka, India / Wikimedia Commons (CC BY-SA 2.0)",
+    "alt": "tirumala-tirupati — File:Tirumala Venkateswara Temple, Tirupati (24255760451).jpg"
+  },
+  "status": "pending",
+  "mode": "pillar",
+  "date": "2026-12-16",
+  "slot": "morning"
+}
