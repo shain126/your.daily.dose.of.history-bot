@@ -13,8 +13,12 @@
     "attribution": "Dinesh Kumar (DK) from Bangalore, Karnataka, India / Wikimedia Commons (CC BY-SA 2.0)",
     "alt": "tirumala-tirupati — File:Tirumala Venkateswara Temple, Tirupati (24255760451).jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-16",
-  "slot": "morning"
+  "slot": "morning",
+  "tweet_ids": [
+    "2132958314614944202",
+    "2132958326489030879"
+  ]
 }
