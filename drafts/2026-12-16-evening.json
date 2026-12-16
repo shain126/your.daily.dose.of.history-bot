@@ -12,8 +12,15 @@
   ],
   "format": "thread",
   "image": null,
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-16",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2133195096153805009",
+    "2133195105565847680",
+    "2133195115023962288",
+    "2133195124431876333",
+    "2133195133810327766"
+  ]
 }
