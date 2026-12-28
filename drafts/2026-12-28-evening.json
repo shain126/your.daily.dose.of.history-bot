@@ -13,8 +13,12 @@
     "attribution": "Jean-Pierre Dalbéra / Wikimedia Commons (CC BY 2.0)",
     "alt": "bhimbetka-zoo-rock-animal-panel — File:1 herd of different animals Peintures rupestres de Bhimbetka (Madhya Pradesh, India).jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-28",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2137490294635413790",
+    "2137490305251172414"
+  ]
 }
