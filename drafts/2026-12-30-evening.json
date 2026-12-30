@@ -13,8 +13,12 @@
     "attribution": "VasuVR / Wikimedia Commons (CC BY 4.0)",
     "alt": "rani-ki-vav-sheshashayi-vishnu-well-shaft — File:GJ25K-39-N-Patan Rani-ki-Vav Kalki Mahishasuramardini 3D.jpg"
   },
-  "status": "pending",
+  "status": "posted",
   "mode": "pillar",
   "date": "2026-12-30",
-  "slot": "evening"
+  "slot": "evening",
+  "tweet_ids": [
+    "2138208777518154124",
+    "2138208788502958160"
+  ]
 }
